@@ -169,3 +169,24 @@ input[type="range"].minimal-slider::-moz-range-thumb {
 #toast-msg {
   transition: opacity 0.3s ease, transform 0.3s ease;
 }
+/* วงเวทค่อยๆ ปรากฏทีละวง จากในออกนอก (เมื่อโหลดหน้าเว็บ)
+   ตัวเลขตัวที่สองของ ringIn คือเวลารอก่อนวงนั้นจะเริ่มขึ้น */
+@keyframes ringIn {
+  from { opacity: 0; scale: 0.8; }
+  to   { opacity: 1; scale: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* ตราตรงกลาง */
+#arcane-sigil > g:last-of-type { animation: fadeIn 1s ease-out 0.3s both; }
+
+.ring-inner-poly   { animation: spinClockwise 50s linear infinite, ringIn 1.2s ease-out 0.9s both; }
+.ring-core-script  { animation: spinClockwise 28s linear infinite, ringIn 1.2s ease-out 1.5s both; }
+.ring-geometry     { animation: spinCounterClockwise 65s linear infinite, ringIn 1.2s ease-out 2.1s both; }
+.ring-runes-inner  { animation: spinClockwise 40s linear infinite, ringIn 1.2s ease-out 2.7s both; }
+.ring-runes-outer  { animation: spinCounterClockwise 55s linear infinite, ringIn 1.2s ease-out 3.3s both; }
+.ring-outer-script { animation: spinClockwise 90s linear infinite, ringIn 1.2s ease-out 3.9s both; }
