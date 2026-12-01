@@ -94,9 +94,9 @@ function triggerSigilPulse() {
 // ใส่เพลง: วางไฟล์ .mp3 ไว้ในโฟลเดอร์ songs แล้วแก้รายการด้านล่าง
 // src ต้องตรงกับชื่อไฟล์ทุกตัวอักษร (ตัวพิมพ์เล็ก/ใหญ่มีผล)
 const playlist = [
-  { title: "pdiddy", artist: "", src: "songs/pdiddy.mp3" },
-  { title: "panama", artist: "", src: "songs/panama.mp3" },
-  { title: "muslim", artist: "pdiddy", src: "songs/muslim.mp3" }
+  { title: "Pdiddy x P9D", artist: "KingOji", src: "songs/pdiddy.mp3" },
+  { title: "Panama Remix", artist: "KingOji", src: "songs/panama.mp3" },
+  { title: "FuckMuslim", artist: "KingOji", src: "songs/muslim.mp3" }
 ];
 
 let currentTrackIdx = 0;
