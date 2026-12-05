@@ -3,8 +3,8 @@
 // ==========================================
 const bioItems = [
   { label: "DISCORD", value: "! 𝑜̄𝒿𝒾", copyText: "super_macy" },
+  { label: "INSTAGRAM", value: "𝑜̄𝒿𝒾", url: "https://www.instagram.com/super._oji/" },
   { label: "GITHUB", value: "𝑜̄𝒿𝒾", url: "https://github.com/KingOji-dev" },
-  { label: "INSTARGRAM", value: "𝑜̄𝒿𝒾", url: "https://www.instagram.com/super._oji/" },
   { label: "ROBLOX", value: "𝑜̄𝒿𝒾", url: "https://www.roblox.com/users/156270618/profile" },
   { label: "TWITTER", value: "@𝑜̄𝒿𝒾", url: "https://x.com/oj1great" },
   { label: "COMMUNITY", value: "The Founding GPO", copyText: "In Progress" }
@@ -94,9 +94,9 @@ function triggerSigilPulse() {
 // ใส่เพลง: วางไฟล์ .mp3 ไว้ในโฟลเดอร์ songs แล้วแก้รายการด้านล่าง
 // src ต้องตรงกับชื่อไฟล์ทุกตัวอักษร (ตัวพิมพ์เล็ก/ใหญ่มีผล)
 const playlist = [
-  { title: "Pdiddy x P9D", artist: "KingOji", src: "songs/pdiddy.mp3" },
-  { title: "Panama Remix", artist: "KingOji", src: "songs/panama.mp3" },
-  { title: "FuckMuslim", artist: "KingOji", src: "songs/muslim.mp3" }
+  { title: "pdiddy", artist: "", src: "songs/pdiddy.mp3" },
+  { title: "panama", artist: "", src: "songs/panama.mp3" },
+  { title: "muslim", artist: "pdiddy", src: "songs/muslim.mp3" }
 ];
 
 let currentTrackIdx = 0;
