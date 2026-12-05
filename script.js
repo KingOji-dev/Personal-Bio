@@ -4,6 +4,7 @@
 const bioItems = [
   { label: "DISCORD", value: "! 𝑜̄𝒿𝒾", copyText: "super_macy" },
   { label: "GITHUB", value: "𝑜̄𝒿𝒾", url: "https://github.com/KingOji-dev" },
+  { label: "INSTARGRAM", value: "𝑜̄𝒿𝒾", url: "https://www.instagram.com/super._oji/" },
   { label: "ROBLOX", value: "𝑜̄𝒿𝒾", url: "https://www.roblox.com/users/156270618/profile" },
   { label: "TWITTER", value: "@𝑜̄𝒿𝒾", url: "https://x.com/oj1great" },
   { label: "COMMUNITY", value: "The Founding GPO", copyText: "In Progress" }
